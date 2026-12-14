@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Admin — repp.my.id</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="login-screen" class="login-box">
+    <h2>Super Admin Login</h2>
+    <p class="muted">Akses kontrol gudang data repp.my.id, java.repp.my.id, dan fight.repp.my.id</p>
+    <input type="password" id="admin-pass-input" placeholder="Masukkan password super admin..." />
+    <button id="login-btn" class="btn primary full">Masuk ke Dashboard</button>
+    <div id="login-error" class="err-msg"></div>
+  </div>
+
+  <div id="dash-screen" class="hidden">
+    <header class="topbar">
+      <div>
+        <h1>REPP ECOSYSTEM — SUPER ADMIN</h1>
+        <small class="muted">Terhubung ke Kurir CRUD • Reset default: <code>1234567890</code></small>
+      </div>
+      <button id="logout-btn" class="btn danger">Keluar</button>
+    </header>
+
+    <nav class="tab-bar">
+      <button class="tab-btn active" data-tab="repp">repp.my.id (Dialog &amp; Nama)</button>
+      <button class="tab-btn" data-tab="reset">Reset Password &amp; Akun</button>
+      <button class="tab-btn" data-tab="fight">fight.repp.my.id Progress</button>
+      <button class="tab-btn" data-tab="java">java.repp.my.id (Forum &amp; JAR)</button>
+    </nav>
+
+    <div id="toast" class="toast hidden"></div>
+    <main id="tab-content"></main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
