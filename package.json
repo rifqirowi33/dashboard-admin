@@ -4,9 +4,12 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "bun run admin-server.js",
-    "dev": "bun --watch run admin-server.js",
-    "check": "bun --check admin-server.js"
+    "build": "bun build admin-server.js --outdir ./build/admin --target=bun && bun build courier.js --outdir ./build/courier --target=bun && bun -e \"import fs from 'fs'; fs.cpSync('public', 'build/admin/public', { recursive: true }); fs.cpSync('public', 'build/courier/public', { recursive: true });\"",
+    "start": "bun run ./build/admin/admin-server.js",
+    "start:courier": "bun run ./build/courier/courier.js",
+    "dev:admin": "bun --watch run admin-server.js",
+    "dev:courier": "bun --watch run courier.js",
+    "check": "bun --check admin-server.js && bun --check courier.js"
   },
   "devDependencies": {
     "@types/bun": "latest"
