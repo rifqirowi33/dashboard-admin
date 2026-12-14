@@ -10,11 +10,5 @@
     "dev:admin": "bun --watch run admin-server.js",
     "dev:courier": "bun --watch run courier.js",
     "check": "bun --check admin-server.js && bun --check courier.js"
-  },
-  "devDependencies": {
-    "@types/bun": "latest"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
   }
 }
