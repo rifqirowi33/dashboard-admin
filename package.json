@@ -1,0 +1,17 @@
+{
+  "name": "dashboard-admin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run admin-server.js",
+    "dev": "bun --watch run admin-server.js",
+    "check": "bun --check admin-server.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
